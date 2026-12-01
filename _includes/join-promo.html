@@ -1,0 +1,13 @@
+{%- comment -%}
+December 2026 offer on the membership page: joining in December already pays
+for 2027 (board decision, fee CHF 50). Shown only while the build date is
+before 1 January 2027; the daily scheduled rebuild drops it on its own.
+Delete this include and its i18n keys (join.promo_lead, join.promo) after.
+
+  include.lang  'en' | 'de' | 'fr' | 'it'
+{%- endcomment -%}
+{%- assign today = site.time | date: '%Y%m%d' | plus: 0 -%}
+{%- if today < 20270101 -%}
+{%- assign t = site.data.i18n[include.lang].join -%}
+<p class="callout join-promo"><strong>{{ t.promo_lead }}</strong> {{ t.promo }}</p>
+{%- endif -%}

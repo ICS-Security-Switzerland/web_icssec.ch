@@ -33,6 +33,8 @@ en:
     based: Based in
   join:
     fee: "CHF 50 per year"
+    promo_lead: "Join now:"
+    promo: "If you join in December 2026, your fee already covers 2027. December is on us."
     privacy_note: "How we handle your data: {link}."
   events:
     label_end: ':'
@@ -96,6 +98,8 @@ de:
     based: Vereinssitz
   join:
     fee: "CHF 50 pro Jahr"
+    promo_lead: "Jetzt beitreten:"
+    promo: "Wer im Dezember 2026 beitritt, zahlt bereits den Beitrag für 2027. Der Dezember ist geschenkt."
     privacy_note: "So gehen wir mit deinen Daten um: {link}."
   events:
     label_end: ':'
@@ -156,6 +160,8 @@ fr:
     based: Basé à
   join:
     fee: "50 CHF par an"
+    promo_lead: "Adhérez maintenant :"
+    promo: "Si vous adhérez en décembre 2026, votre cotisation couvre déjà 2027. Le mois de décembre est offert."
     privacy_note: "Comment nous traitons vos données : {link}."
   events:
     label_end: ' :'
@@ -217,6 +223,8 @@ it:
     based: Sede
   join:
     fee: "50 CHF all'anno"
+    promo_lead: "Aderisci ora:"
+    promo: "Chi aderisce a dicembre 2026 paga già la quota per il 2027. Dicembre è in omaggio."
     privacy_note: "Come trattiamo i tuoi dati: {link}."
   events:
     label_end: ':'

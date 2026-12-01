@@ -14,6 +14,8 @@ permalink: /fr/members/
   <div><dt>Ce que signifie l'adhésion</dt><dd>Une voix à l'assemblée générale et un réseau de pairs dans l'industrie suisse</dd></div>
 </dl>
 
+{% include join-promo.html lang=page.lang %}
+
 ## Comment ça marche
 
 1. Remplissez et envoyez le formulaire ci-dessous.
