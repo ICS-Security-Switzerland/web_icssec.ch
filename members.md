@@ -14,6 +14,8 @@ Connect with practitioners, share knowledge and strengthen industrial cybersecur
   <div><dt>What membership means</dt><dd>A say at the general assembly and a peer network across Swiss industry</dd></div>
 </dl>
 
+{% include join-promo.html lang=page.lang %}
+
 ## How it works
 
 1. Fill in the form below and send it.

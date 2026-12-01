@@ -14,6 +14,8 @@ Fai rete con professionisti, condividi le tue conoscenze e rafforza la cybersicu
   <div><dt>Che cosa significa essere membro</dt><dd>Voce in capitolo all'assemblea generale e una rete di pari nell'industria svizzera</dd></div>
 </dl>
 
+{% include join-promo.html lang=page.lang %}
+
 ## Come funziona
 
 1. Compila e invia il modulo qui sotto.

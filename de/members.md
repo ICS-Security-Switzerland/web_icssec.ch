@@ -14,6 +14,8 @@ Vernetze dich mit Fachleuten, teile Wissen und stärke die industrielle Cybersic
   <div><dt>Was die Mitgliedschaft bedeutet</dt><dd>Mitsprache an der Generalversammlung und ein Netzwerk quer durch die Schweizer Industrie</dd></div>
 </dl>
 
+{% include join-promo.html lang=page.lang %}
+
 ## So funktioniert's
 
 1. Formular unten ausfüllen und absenden.
