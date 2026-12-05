@@ -34,6 +34,13 @@
 # pages, the homepage teaser, the schema.org markup and the per-event calendar
 # download all render from this file, so they cannot disagree with each other.
 
+- date: 2027-01-20
+  start: "16:00"
+  end: "17:00"
+  online: true
+  title: "Post-Quantum Readiness for OT: Planning Cryptographic Resilience in Long-Lived Industrial Control Systems"
+  speaker: "[Anton Shipulin](https://www.linkedin.com/in/shipulin/)"
+
 - date: 2027-01-25
   start: "18:15"
   en:
