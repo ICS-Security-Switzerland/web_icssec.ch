@@ -41,6 +41,13 @@
   title: "Post-Quantum Readiness for OT: Planning Cryptographic Resilience in Long-Lived Industrial Control Systems"
   speaker: "[Anton Shipulin](https://www.linkedin.com/in/shipulin/)"
 
+- date: 2027-02-05
+  start: "13:00"
+  online: true
+  language: en
+  title: Wer gibt den Fernzugriff eines Wartungsdienstleisters frei?
+  speaker: "[Valeri Milke](https://www.linkedin.com/in/valeri-milke/)"
+
 - date: 2027-01-25
   start: "18:15"
   en:
