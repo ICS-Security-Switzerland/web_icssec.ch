@@ -34,6 +34,13 @@
 # pages, the homepage teaser, the schema.org markup and the per-event calendar
 # download all render from this file, so they cannot disagree with each other.
 
+- date: 2027-03-04
+  start: "16:00"
+  end: "17:00"
+  online: true
+  title: CVE-Flut und KI-Angriffe in der OT
+  speaker: "[Tim Senn](https://www.linkedin.com/in/tim-senn/) (Narrowin), [Martin Scheu](https://www.linkedin.com/in/martin-scheu/) (Switch)"
+
 - date: 2027-01-20
   start: "16:00"
   end: "17:00"
