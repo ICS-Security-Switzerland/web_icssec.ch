@@ -119,6 +119,10 @@
 /* ---------- Reset & Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 
+/* The header is sticky: without this, a link to #event-... scrolls the title
+   it points at underneath it. */
+html { scroll-padding-top: calc(var(--header-height) + 16px); }
+
 body {
   font-family: var(--font-sans);
   font-size: 16px;
@@ -292,6 +296,7 @@ input:focus-visible,
   margin-left: 10px;
 }
 .lang-btn {
+  font-family: inherit;
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -523,6 +528,22 @@ blockquote {
   border-left: 3px solid var(--color-accent);
 }
 
+/* ---------- Photo ----------
+   Column width, square corners, caption underneath: a picture in a printed
+   programme. */
+.photo {
+  margin: 24px 0 28px;
+}
+.photo img {
+  display: block;
+  width: 100%;
+}
+.photo figcaption {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  color: var(--color-text-secondary);
+}
+
 /* ---------- Code ---------- */
 code {
   font-family: var(--font-mono);
@@ -599,11 +620,11 @@ strong {
 }
 
 /* ---------- Columns with a rule on top ----------
-   Mission statements, key facts, contact details and the board used to be
+   What we do, key facts, contact details and the board used to be
    grey cards with shadows, icon tiles and initials discs. Now they are what
    they would be on a printed page: short columns, each opened by a rule.
-   The mission columns get the heavier rule, being the statement of what the
-   association is for.
+   The columns on the home page get the heavier rule, being what the
+   association actually does.
 
    All of them are still lists underneath (<ul> or <dl>), so the list resets
    further up are undone here: ul gets padding-left: 22px, li margin-bottom. */
@@ -897,7 +918,8 @@ a.event--teaser:hover .event-teaser-title {
 
 /* 404 */
 .not-found {
-  padding: 56px 0 72px;
+  padding-top: 56px;
+  padding-bottom: 72px;
 }
 .not-found ul {
   list-style: none;
@@ -936,7 +958,7 @@ a.event--teaser:hover .event-teaser-title {
 /* ---------- Call for talks ----------
    Between the upcoming events and the archive: there to be found, but
    quieter than the programme around it. Opened by the same rule as the
-   mission columns, with the outlined button: a club invites speakers, it
+   home page columns, with the outlined button: a club invites speakers, it
    does not advertise for them. */
 .talks-cta {
   margin: 32px 0 0;
@@ -1062,6 +1084,13 @@ a.event--teaser:hover .event-teaser-title {
   font-size: 0.8rem;
   color: rgba(237,242,247,0.55);
 }
+/* The accent red is 3.2:1 on the footer; this is the colour around it. */
+.footer-bottom a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.footer-bottom a:hover { color: #e85454; }
 
 
 /* ============================================================
@@ -1146,14 +1175,15 @@ a.event--teaser:hover .event-teaser-title {
     margin-top: 4px;
   }
 
+  /* No side padding: .hero-inner has the page's 24px already. */
   .hero {
-    padding: 48px 20px 40px;
+    padding: 44px 0 40px;
   }
   .hero-title {
-    font-size: 1.75rem;
+    font-size: 2rem;
   }
   .hero-subtitle {
-    font-size: 0.98rem;
+    font-size: 1.05rem;
   }
 
   .footer-inner {
@@ -1164,9 +1194,9 @@ a.event--teaser:hover .event-teaser-title {
 
 @media (max-width: 480px) {
   .hero-title {
-    font-size: 1.4rem;
+    font-size: 1.85rem;
   }
   h1 { font-size: 1.5rem; }
   h2 { font-size: 1.3rem; }
-  .page-heading { font-size: 1.5rem; }
+  .page-heading { font-size: 1.75rem; }
 }

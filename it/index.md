@@ -25,9 +25,11 @@ Per chiunque in Svizzera si occupi della sicurezza degli impianti industriali, o
 - Curiosi che vogliono conoscere il settore
 {: .audience}
 
-Se sei curioso, partecipa a uno dei nostri eventi e vieni a conoscerci.
+Le nostre presentazioni e i nostri meetup sono aperti a tutti, anche a chi non è membro. Vieni a conoscerci.
 
 ## Cosa facciamo
+
+{% include photo.html src="gotthard-2026-03.jpg" alt="Gruppo di visitatori con indumenti di sicurezza arancioni e casco davanti a un edificio tecnico" caption="Visita al tunnel di base del Gottardo, Faido, marzo 2026" %}
 
 <ul class="mission-grid">
   <li class="mission-card">
@@ -47,18 +49,16 @@ Se sei curioso, partecipa a uno dei nostri eventi e vieni a conoscerci.
 **Indipendente e non commerciale.** Da noi non si vende nulla e l'associazione non procura né incarichi né consulenze. Gli interventi sono neutrali rispetto ai fornitori ([le nostre linee guida](./events/#talks-cta-title)). Così i professionisti possono parlare apertamente di esperienze e buone pratiche.
 {: .callout}
 
+## Che cosa ci muove
+
+ICS Security Switzerland è un'associazione senza scopo di lucro fondata nel settembre 2025, che oggi riunisce oltre 60 professionisti. Promuoviamo lo scambio di conoscenze e l'adozione degli standard [ISA/IEC 62443](https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards) per la protezione delle infrastrutture critiche e dei settori industriali come energia, acqua, trasporti e manifattura.
+
+[Scopri di più sull'associazione e sul comitato](./about/)
+{: .more-link}
+
 ## Diventa membro
 
 Con la quota di **{{ site.data.i18n[page.lang].join.fee }}** sostieni un'associazione professionale indipendente e rendi possibili eventi neutrali e non commerciali. Come membro sei invitato all'assemblea generale.
 
 [Diventa membro](./members/){: .btn} Iscrizione con un breve modulo
 {: .cta}
-
-## Che cosa ci muove
-
-ICS Security Switzerland è un'associazione senza scopo di lucro fondata nel settembre 2025, che oggi riunisce oltre 60 professionisti e organizzazioni. Promuoviamo lo scambio di conoscenze e l'adozione degli standard [ISA/IEC 62443](https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards) per la protezione delle infrastrutture critiche e dei settori industriali come energia, acqua, trasporti e manifattura.
-
-{% include mission.html lang=page.lang %}
-
-[Scopri di più sull'associazione e sul comitato](./about/)
-{: .more-link}

@@ -1,33 +1,18 @@
 ---
 layout: page
 title: Über uns
-description: "Wer hinter ICS Security Switzerland steht: ein neutraler, gemeinnütziger Verein mit Sitz in Bern, sein Vorstand und seine Mitglieder."
+description: "Wer hinter ICS Security Switzerland steht: ein neutraler, gemeinnütziger Verein mit Sitz in Bern und sein Vorstand."
 lang: de
 permalink: /de/about/
 ---
 
-**ICS Security Switzerland** ist ein neutraler, gemeinnütziger Verein, der Ingenieure, Betreiber, Integratoren und Assessoren zusammenbringt, um die OT- und IACS-Security über einzelne Organisationen und kommerzielle Interessen hinaus voranzutreiben.
+**ICS Security Switzerland** ist ein neutraler, gemeinnütziger Verein mit Sitz in Bern. Bei uns treffen sich Fachleute aus Betrieb, Integration, Engineering und Assessment, um offen über OT-Security zu sprechen, ohne Verkaufsabsicht.
 
-Wir sind eine kleine, engagierte Gruppe von Fachleuten, die an Zusammenarbeit statt Konkurrenz glauben — und daran, Menschen zusammenzubringen, die sich für industrielle Cybersicherheit in der Schweiz einsetzen.
+{% include photo.html src="gv-2026-05.jpg" alt="Mitglieder des Vereins an einem langen Tisch mit Essen und Getränken" caption="Generalversammlung in Zürich, Mai 2026" %}
 
----
-
-### Unser Team
+## Unser Team
 
 {% include team.html lang=page.lang %}
-
----
-
-### Unsere Mitglieder
-
-Unsere wichtigste Ressource.
-
-- Expertinnen, Experten und Interessierte aus verschiedenen Branchen  
-- Offen für Wissensaustausch und neue Perspektiven  
-- Getrieben von Zusammenarbeit, nicht Wettbewerb  
-- Der Grund, warum es diese Community überhaupt gibt  
-
----
 
 <dl class="facts">
   <div><dt>Gegründet</dt><dd>9. September 2025</dd></div>

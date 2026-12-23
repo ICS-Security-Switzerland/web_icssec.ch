@@ -1,0 +1,14 @@
+{%- comment -%}
+One photograph with a caption, in the width of the text column.
+
+  include.src      file name in assets/images/, 1024x640
+  include.alt      what can be seen, for people who cannot see it
+  include.caption  what it was, where and when
+
+Only real photographs from the association's own events. The files are cropped
+to 8:5 and carry no metadata.
+{%- endcomment -%}
+<figure class="photo">
+  <img src="{{ '/assets/images/' | append: include.src | relative_url }}" alt="{{ include.alt | escape }}" width="1024" height="640" loading="lazy" decoding="async">
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>
