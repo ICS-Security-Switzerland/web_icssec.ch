@@ -7,7 +7,7 @@ permalink: /privacy/
 ---
 
 ## ICS Security Switzerland
-_As of: 21 March 2026_
+_As of: 23 December 2026_
 
 This Privacy Policy informs you about how the association **ICS Security Switzerland** processes personal data within the meaning of the Swiss Data Protection Act (DSG).  
 It applies to association members, interested parties, event participants, and visitors to our website.
@@ -71,6 +71,7 @@ When joining the association and registering via the **Webling portal**, we coll
 - Invoice and payment history (membership fees)  
 - **Industry / Sector**  
 - **City / Place of residence**  
+- Preferred language  
 
 This information is used for:
 
@@ -84,6 +85,13 @@ No profiling.**
 
 Membership management and registration is handled via **Webling** membership software by uSystems GmbH (Switzerland). Data is stored exclusively in Switzerland or the EU.
 
+The application form on our website is loaded directly from Webling. When you open the page, the form also loads technical files from the servers of **Cloudflare** (cdnjs.cloudflare.com) and **unpkg** (unpkg.com). This transmits your IP address to these providers, whose servers may be located outside Switzerland and the EU.
+
+---
+
+### 2.4 Photos from Events
+We show a small number of group photos from our events on this website. If you can be recognised in one of them and do not want that, write to **info@icssec.ch** and we will remove the photo.
+
 ---
 
 ## 3. Purpose of Data Processing
@@ -95,6 +103,7 @@ We use data exclusively for:
 - Communication regarding association activities  
 - Membership management  
 - Collaborative organisation of content, training & site visits  
+- Showing group photos from our events on this website (see section 2.4)  
 
 The association uses **no tracking tools**, conducts **no profiling**, and carries out **no commercial advertising**.
 
@@ -105,8 +114,9 @@ The association uses **no tracking tools**, conducts **no profiling**, and carri
 We do **not share** personal data with third parties.  
 Exceptions only:
 
-- if there is a legal obligation, or  
-- if external platforms (such as LinkedIn Events) are technically necessary.
+- if there is a legal obligation,  
+- if external platforms (such as LinkedIn Events) are technically necessary, or  
+- if your IP address is transmitted to Cloudflare and unpkg when the application form loads (see section 2.3).
 
 ### 4.1 Data Processing by Webling
 

@@ -6,7 +6,7 @@ lang: de
 permalink: /de/members/
 ---
 
-Vernetze dich mit Fachleuten, teile Wissen und stärke die industrielle Cybersicherheit in der Schweiz. Deine Mitgliedschaft ermöglicht neutrale, nicht-kommerzielle Fach-Events und Wissensaustausch auf Augenhöhe.
+Als Mitglied trägst du einen unabhängigen Verein mit, der nichts verkauft und keine Aufträge vermittelt. Unsere Vorträge und Meetups stehen allen offen. Mit deinem Beitrag hilfst du mit, dass es sie weiterhin gibt.
 
 <dl class="join-facts">
   <div><dt>Mitgliederbeitrag</dt><dd>{{ site.data.i18n[page.lang].join.fee }}</dd></div>
@@ -22,7 +22,7 @@ Vernetze dich mit Fachleuten, teile Wissen und stärke die industrielle Cybersic
 2. Wir prüfen deine Anmeldung persönlich und senden dir die Vereinsstatuten sowie deine QR-Rechnung per E-Mail.
 3. Nach Zahlungseingang bist du Mitglied.
 
-<p class="join-note">Die Statuten erhältst du mit unserer E-Mail. Möchtest du sie vor der Anmeldung lesen oder hast du andere Fragen, schreib uns an <a href="mailto:info@icssec.ch">info@icssec.ch</a>.</p>
+<p class="join-note">Die Mitgliedschaft ist persönlich, Firmen können derzeit noch nicht beitreten. Die Statuten erhältst du mit unserer E-Mail. Möchtest du sie vor der Anmeldung lesen oder hast du andere Fragen, schreib uns an <a href="mailto:info@icssec.ch">info@icssec.ch</a>.</p>
 
 ## Anmeldeformular
 

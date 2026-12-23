@@ -9,7 +9,8 @@ Each card links to its full entry on the events page (event-item.html gives
 every card an id of the form event-YYYY-MM-DD). Uses the optional
 per-language `teaser` field when present, otherwise the title. The label is
 rendered as plain text on purpose: the card is one <a>, so the label must not
-bring links of its own.
+bring links of its own. The speaker follows for the same reason without the
+link the events page has.
 {%- endcomment -%}
 {%- assign t = site.data.i18n[include.lang] -%}
 {%- assign L = t.date -%}
@@ -22,6 +23,7 @@ bring links of its own.
 {%- assign day = ev.date | date: '%Y%m%d' | plus: 0 -%}
 {%- if day >= today and shown < limit -%}
 {%- assign l = ev[include.lang] -%}
+{%- assign speaker = l.speaker | default: ev.speaker | markdownify | strip_html | strip -%}
 {%- assign label = l.teaser | default: ev.teaser | default: l.title | default: ev.title -%}
 {%- comment -%}
 The time is shown whenever there is one, open-ended get-togethers included
@@ -38,7 +40,7 @@ The time is shown whenever there is one, open-ended get-togethers included
 {%- assign badge_month = L.months[month_index] | slice: 0, 3 | capitalize -%}
 <a class="event event--teaser" href="{{ t.prefix }}events/#event-{{ iso_date }}">
 <span class="event-badge" aria-hidden="true"><span class="event-badge-day">{{ badge_day }}</span><span class="event-badge-month">{{ badge_month }}</span></span>
-<span class="event-main"><span class="event-teaser-title">{{ label }}</span><span class="event-when">{% include event-when.html event=ev lang=include.lang weekday=false time=show_time %}{% if ev.online %} · {{ t.events.online }}{% endif %}</span></span>
+<span class="event-main"><span class="event-teaser-title">{{ label }}</span><span class="event-when">{% include event-when.html event=ev lang=include.lang weekday=false time=show_time %}{% if ev.online %} · {{ t.events.online }}{% endif %}{% if speaker != '' %} · {{ speaker }}{% endif %}</span></span>
 </a>
 {%- assign shown = shown | plus: 1 -%}
 {%- endif -%}

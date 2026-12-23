@@ -49,7 +49,7 @@ en:
     join_label: "Taking part"
     join: "Join the online meeting"
     join_pending: "Meeting link to follow"
-    questions: "Questions about taking part, registration or the language of an event? Write to {email}."
+    questions: "Our talks and meetups are free and open to everyone, members or not. At meetups, everyone pays for their own drinks. If an event needs registration, costs something or is for members only, its entry says so. Questions? Write to {email}."
     language: "Language"
     languages: { de: "German", en: "English", fr: "French", it: "Italian" }
     subscribe: "Subscribe to the events calendar"
@@ -114,7 +114,7 @@ de:
     join_label: "Teilnahme"
     join: "Zum Online-Meeting"
     join_pending: "Der Meeting-Link folgt"
-    questions: "Fragen zur Teilnahme, zur Anmeldung oder zur Sprache eines Anlasses? Schreib uns an {email}."
+    questions: "Unsere Vorträge und Meetups sind kostenlos und offen für alle, auch ohne Mitgliedschaft. Getränke zahlen bei Meetups alle selbst. Braucht es eine Anmeldung, kostet ein Anlass etwas oder ist er nur für Mitglieder, steht das beim Termin. Fragen? Schreib uns an {email}."
     language: "Sprache"
     languages: { de: "Deutsch", en: "Englisch", fr: "Französisch", it: "Italienisch" }
     subscribe: "Veranstaltungskalender abonnieren"
@@ -176,7 +176,7 @@ fr:
     join_label: "Participation"
     join: "Rejoindre la réunion en ligne"
     join_pending: "Lien de réunion à venir"
-    questions: "Des questions sur la participation, l'inscription ou la langue d'un événement ? Écrivez-nous à {email}."
+    questions: "Nos présentations et meetups sont gratuits et ouverts à tous, membres ou non. Lors des meetups, chacun paie ses boissons. Si une inscription est nécessaire, ou si un événement est payant ou réservé aux membres, c'est précisé dans l'annonce de l'événement. Des questions ? Écrivez-nous à {email}."
     language: "Langue"
     languages: { de: "allemand", en: "anglais", fr: "français", it: "italien" }
     subscribe: "S'abonner au calendrier des événements"
@@ -239,7 +239,7 @@ it:
     join_label: "Partecipazione"
     join: "Partecipa alla riunione online"
     join_pending: "Link alla riunione in arrivo"
-    questions: "Domande su partecipazione, iscrizione o lingua di un evento? Scrivici a {email}."
+    questions: "Le nostre presentazioni e i nostri meetup sono gratuiti e aperti a tutti, anche a chi non è membro. Ai meetup ognuno paga le proprie bevande. Se serve un'iscrizione, o se un evento è a pagamento o riservato ai membri, lo trovi indicato accanto all'evento. Domande? Scrivici a {email}."
     language: "Lingua"
     languages: { de: "tedesco", en: "inglese", fr: "francese", it: "italiano" }
     subscribe: "Abbonati al calendario degli eventi"

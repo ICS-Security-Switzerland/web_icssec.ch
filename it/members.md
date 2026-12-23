@@ -6,7 +6,7 @@ lang: it
 permalink: /it/members/
 ---
 
-Fai rete con professionisti, condividi le tue conoscenze e rafforza la cybersicurezza industriale in Svizzera. La tua adesione rende possibili eventi neutrali e non commerciali e scambi tra pari.
+Come membro sostieni un'associazione indipendente che non vende nulla e non procura incarichi. Le nostre presentazioni e i nostri meetup sono aperti a tutti. Con la tua quota ci aiuti a continuare a organizzarli.
 
 <dl class="join-facts">
   <div><dt>Quota associativa</dt><dd>{{ site.data.i18n[page.lang].join.fee }}</dd></div>
@@ -22,7 +22,7 @@ Fai rete con professionisti, condividi le tue conoscenze e rafforza la cybersicu
 2. Esaminiamo personalmente la tua iscrizione e ti inviamo via e-mail lo statuto dell'associazione e la tua fattura QR.
 3. Dopo il ricevimento del pagamento sei membro.
 
-<p class="join-note">Lo statuto ti arriva con la nostra e-mail. Se vuoi leggerlo prima di iscriverti, o per altre domande, scrivici a <a href="mailto:info@icssec.ch">info@icssec.ch</a>.</p>
+<p class="join-note">L'adesione è personale; le aziende non possono ancora aderire. Lo statuto ti arriva con la nostra e-mail. Se vuoi leggerlo prima di iscriverti, o per altre domande, scrivici a <a href="mailto:info@icssec.ch">info@icssec.ch</a>.</p>
 
 ## Modulo di iscrizione
 
