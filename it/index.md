@@ -25,7 +25,7 @@ Per chiunque in Svizzera si occupi della sicurezza degli impianti industriali, o
 - Curiosi che vogliono conoscere il settore
 {: .audience}
 
-Le nostre presentazioni e i nostri meetup sono aperti a tutti, anche a chi non è membro. Vieni a conoscerci.
+Le nostre presentazioni e i nostri meetup sono gratuiti e aperti a tutti, anche a chi non è membro. Vieni a conoscerci.
 
 ## Cosa facciamo
 

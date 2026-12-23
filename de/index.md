@@ -25,7 +25,7 @@ Für alle, die in der Schweiz mit der Sicherheit industrieller Anlagen zu tun ha
 - Interessierte, die das Thema kennenlernen möchten
 {: .audience}
 
-Unsere Vorträge und Meetups sind offen für alle, auch ohne Mitgliedschaft. Schau gerne vorbei und lerne uns kennen.
+Unsere Vorträge und Meetups sind kostenlos und offen für alle, auch ohne Mitgliedschaft. Schau gerne vorbei und lerne uns kennen.
 
 ## Was bei uns passiert
 

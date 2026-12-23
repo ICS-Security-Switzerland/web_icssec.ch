@@ -25,7 +25,7 @@ Pour toute personne en Suisse concernée par la sécurité des installations ind
 - Personnes curieuses de découvrir le domaine
 {: .audience}
 
-Nos présentations et meetups sont ouverts à tous, membres ou non. N'hésitez pas à venir faire connaissance.
+Nos présentations et meetups sont gratuits et ouverts à tous, membres ou non. N'hésitez pas à venir faire connaissance.
 
 ## Ce qui se passe chez nous
 

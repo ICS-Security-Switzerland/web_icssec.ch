@@ -25,7 +25,7 @@ Anyone in Switzerland who deals with the security of industrial systems, or want
 - Anyone curious to get to know the field
 {: .audience}
 
-Our talks and meetups are open to everyone, members or not. Feel free to drop by and see what we’re about.
+Our talks and meetups are free and open to everyone, members or not. Feel free to drop by and see what we’re about.
 
 ## What happens here
 
