@@ -51,6 +51,7 @@ en:
     language: "Language"
     languages: { de: "German", en: "English", fr: "French", it: "Italian" }
     subscribe: "Subscribe to the events calendar"
+    talk_description: "Free online talk with {speaker}, open to everyone."
   date:
     # %w index: 0 = Sunday
     weekdays: [Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday]
@@ -114,6 +115,7 @@ de:
     language: "Sprache"
     languages: { de: "Deutsch", en: "Englisch", fr: "Französisch", it: "Italienisch" }
     subscribe: "Veranstaltungskalender abonnieren"
+    talk_description: "Kostenloser Online-Vortrag mit {speaker}, offen für alle."
   date:
     weekdays: [Sonntag, Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag]
     months: [Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember]
@@ -174,6 +176,7 @@ fr:
     language: "Langue"
     languages: { de: "allemand", en: "anglais", fr: "français", it: "italien" }
     subscribe: "S'abonner au calendrier des événements"
+    talk_description: "Présentation en ligne gratuite avec {speaker}, ouverte à tous."
   date:
     weekdays: [Dimanche, Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi]
     months: [janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
@@ -235,6 +238,7 @@ it:
     language: "Lingua"
     languages: { de: "tedesco", en: "inglese", fr: "francese", it: "italiano" }
     subscribe: "Abbonati al calendario degli eventi"
+    talk_description: "Presentazione online gratuita con {speaker}, aperta a tutti."
   date:
     weekdays: [Domenica, Lunedì, Martedì, Mercoledì, Giovedì, Venerdì, Sabato]
     months: [gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre]

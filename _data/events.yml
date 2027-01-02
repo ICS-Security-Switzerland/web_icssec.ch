@@ -20,6 +20,10 @@
 #   language    optional, the language the event is held in: de | en | fr | it.
 #               Shown on the card and in the schema.org markup only when set;
 #               leave it out rather than guess.
+#   members_only  true for events that are not open to everyone, such as the
+#               general assembly. Keeps them out of the schema.org markup,
+#               which announces public, free events. Say it in `note` too,
+#               that is what visitors read.
 #   slides      optional URL to the deck. Rendered as a link on the card.
 #   recording   optional URL to a recording. Same.
 #   uid_suffix  optional. The UID of the downloadable calendar entry is built
@@ -50,6 +54,7 @@
 
 - date: 2027-01-25
   start: "18:15"
+  members_only: true
   en:
     title: General Assembly with Apéro riche
     location: Switch, Werdstrasse 2, 8004 Zurich

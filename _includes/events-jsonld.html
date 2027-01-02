@@ -4,8 +4,14 @@ _data/events.yml the page renders from — so it cannot drift from what a
 visitor sees.
 
 Only upcoming events are emitted; past events carry no value for search
-engines and would only add noise. Every field comes from the data — nothing
-is filled in to satisfy the schema.
+engines and would only add noise. Members-only events are left out as well:
+Google does not accept them as events. What the data does not say stays out,
+even if Search Console lists it as missing: an end time nobody has set is not
+guessed. Two things hold for every event emitted here, because the association
+runs its talks and meetups that way: they are free and open to everyone.
+
+The speakers are read from `speaker`: separated by commas, a company in
+brackets after the name.
 {%- endcomment -%}
 {%- assign today = site.time | date: '%Y%m%d' | plus: 0 -%}
 {%- assign by_date = site.data.events | sort: 'date' -%}
@@ -14,12 +20,14 @@ is filled in to satisfy the schema.
 {%- assign first = true -%}
 {%- for ev in by_date -%}
 {%- assign day = ev.date | date: '%Y%m%d' | plus: 0 -%}
-{%- if day >= today -%}
+{%- if day >= today and ev.members_only != true -%}
 {%- assign l = ev[page.lang] -%}
 {%- assign title = l.title | default: ev.title -%}
 {%- assign topic = l.topic | default: ev.topic -%}
 {%- assign location = l.location | default: ev.location -%}
 {%- assign note = l.note | default: ev.note -%}
+{%- assign speaker = l.speaker | default: ev.speaker | markdownify | strip_html | strip -%}
+{%- assign event_url = ev.date | date: '%Y-%m-%d' | prepend: '#event-' | prepend: page_url -%}
 {%- if topic -%}
 {%- assign topic_text = topic | markdownify | strip_html | strip -%}
 {%- assign name = title | append: ': ' | append: topic_text -%}
@@ -47,8 +55,16 @@ is filled in to satisfy the schema.
 {%- endif -%}
 {%- if note -%}
 ,"description":{{ note | markdownify | strip_html | strip | jsonify }}
+{%- elsif ev.online and speaker != '' -%}
+{%- assign talk_text = site.data.i18n[page.lang].events.talk_description | replace: '{speaker}', speaker -%}
+,"description":{{ talk_text | jsonify }}
 {%- endif -%}
-{%- if ev.language -%},"inLanguage":{{ ev.language | jsonify }}{%- endif -%},"url":{{ page_url | jsonify }},"organizer":{"@type":"Organization","name":"ICS Security Switzerland","url":"https://www.icssec.ch"}}
+{%- if speaker != '' -%}
+{%- assign names = speaker | split: ', ' -%}
+,"performer":[{%- for n in names -%}{%- assign person = n | split: ' (' | first | strip -%}{"@type":"Person","name":{{ person | jsonify }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]
+{%- endif -%}
+,"image":{{ '/assets/images/og-image.png' | absolute_url | jsonify }},"isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"CHF","availability":"https://schema.org/InStock","url":{{ event_url | jsonify }}}
+{%- if ev.language -%},"inLanguage":{{ ev.language | jsonify }}{%- endif -%},"url":{{ event_url | jsonify }},"organizer":{"@type":"Organization","name":"ICS Security Switzerland","url":"https://www.icssec.ch"}}
 {%- endif -%}
 {%- endfor -%}
 {%- endcapture -%}
