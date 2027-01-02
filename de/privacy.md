@@ -7,7 +7,7 @@ permalink: /de/privacy/
 ---
 
 ## ICS Security Switzerland
-_Stand: 21. März 2026_
+_Stand: 23. Dezember 2026_
 
 Diese Datenschutzerklärung informiert darüber, wie der Verein **ICS Security Switzerland** Personendaten im Sinne des Schweizer Datenschutzgesetzes (DSG) bearbeitet.  
 Sie gilt für Vereinsmitglieder, Interessierte, Event-Teilnehmende sowie Besucherinnen und Besucher unserer Website.
@@ -71,6 +71,7 @@ Bei der Aufnahme in den Verein und bei der Anmeldung über das **Webling-Portal*
 - Rechnungs- und Zahlungshistorie (Mitgliederbeiträge)  
 - **Industry / Branche**  
 - **City / Wohnort**  
+- Bevorzugte Sprache  
 
 Diese Angaben werden genutzt für:
 
@@ -84,6 +85,13 @@ Keine Profilbildung.**
 
 Die Mitgliederverwaltung und Anmeldung erfolgt über die **Webling Vereinssoftware** der uSystems GmbH (Schweiz). Die Daten werden ausschliesslich in der Schweiz oder EU gespeichert.
 
+Das Anmeldeformular auf unserer Website wird direkt von Webling geladen. Beim Aufruf der Seite lädt das Formular zudem technische Programmdateien von Servern der Anbieter **Cloudflare** (cdnjs.cloudflare.com) und **unpkg** (unpkg.com). Dabei wird Ihre IP-Adresse an diese Anbieter übermittelt. Deren Server können auch ausserhalb der Schweiz und der EU stehen.
+
+---
+
+### 2.4 Fotos von Veranstaltungen
+Auf unserer Website zeigen wir einzelne Gruppenfotos von unseren Veranstaltungen. Wenn Sie auf einem Foto erkennbar sind und das nicht möchten, schreiben Sie an **info@icssec.ch**, dann entfernen wir das Foto.
+
 ---
 
 ## 3. Zweck der Datenverarbeitung
@@ -95,6 +103,7 @@ Wir verwenden Daten ausschliesslich für:
 - Kommunikation rund um Vereinsaktivitäten  
 - Mitgliederverwaltung  
 - gemeinschaftliche Organisation von Inhalten, Trainings & Site Visits  
+- Veröffentlichung von Gruppenfotos unserer Veranstaltungen auf dieser Website (siehe Abschnitt 2.4)  
 
 Der Verein verwendet **keine Tracking-Tools**, betreibt **kein Profiling** und führt **keine kommerzielle Werbung** durch.
 
@@ -105,8 +114,9 @@ Der Verein verwendet **keine Tracking-Tools**, betreibt **kein Profiling** und f
 Wir geben personenbezogene Daten **nicht an Dritte** weiter.  
 Ausnahmen nur:
 
-- wenn eine gesetzliche Verpflichtung besteht, oder  
-- wenn externe Plattformen (wie LinkedIn Events) technisch notwendig sind.
+- wenn eine gesetzliche Verpflichtung besteht,  
+- wenn externe Plattformen (wie LinkedIn Events) technisch notwendig sind, oder  
+- wenn beim Laden des Anmeldeformulars Ihre IP-Adresse an Cloudflare und unpkg übermittelt wird (siehe Abschnitt 2.3).
 
 ### 4.1 Auftragsverarbeitung durch Webling
 

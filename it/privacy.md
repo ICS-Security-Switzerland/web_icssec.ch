@@ -7,7 +7,7 @@ permalink: /it/privacy/
 ---
 
 ## ICS Security Switzerland
-_Aggiornamento: 21 marzo 2026_
+_Aggiornamento: 23 dicembre 2026_
 
 La presente informativa sulla privacy descrive come l'associazione **ICS Security Switzerland** tratta i dati personali ai sensi della legge svizzera sulla protezione dei dati (LPD).  
 Si applica ai soci dell'associazione, agli interessati, ai partecipanti agli eventi e ai visitatori del nostro sito web.
@@ -37,7 +37,7 @@ Quando si utilizzano servizi esterni come LinkedIn, si applicano le relative pol
 
 - [Informativa sulla privacy di LinkedIn](https://it.linkedin.com/legal/privacy-policy)
 - [Informativa sulla privacy di Google](https://policies.google.com/privacy?hl=it)
-- [Dichiarazione sulla privacy di GitHub](https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement)
+- [Dichiarazione sulla privacy di GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 I link esterni possono condurre a diverse condizioni sulla privacy.
 
@@ -71,6 +71,7 @@ Al momento dell'adesione e della registrazione tramite il **portale Webling**, r
 - Storico di fatturazione e pagamento (quote associative)  
 - **Settore / Industria**  
 - **Città / Luogo di residenza**  
+- Lingua preferita  
 
 Queste informazioni vengono utilizzate per:
 
@@ -84,6 +85,13 @@ Nessuna profilazione.**
 
 La gestione dei soci e la registrazione avvengono tramite il software **Webling** di uSystems GmbH (Svizzera). I dati vengono archiviati esclusivamente in Svizzera o nell'UE.
 
+Il modulo di iscrizione sul nostro sito viene caricato direttamente da Webling. All'apertura della pagina, il modulo carica anche file tecnici dai server di **Cloudflare** (cdnjs.cloudflare.com) e **unpkg** (unpkg.com). In questo modo il vostro indirizzo IP viene trasmesso a questi fornitori, i cui server possono trovarsi al di fuori della Svizzera e dell'UE.
+
+---
+
+### 2.4 Foto di eventi
+Sul nostro sito pubblichiamo alcune foto di gruppo dei nostri eventi. Se siete riconoscibili in una di esse e non lo desiderate, scrivete a **info@icssec.ch** e rimuoveremo la foto.
+
 ---
 
 ## 3. Finalità del trattamento dei dati
@@ -95,6 +103,7 @@ Utilizziamo i dati esclusivamente per:
 - Comunicazione relativa alle attività associative  
 - Gestione dei soci  
 - Organizzazione condivisa di contenuti, formazioni & visite in loco  
+- Pubblicazione di foto di gruppo dei nostri eventi su questo sito (vedi sezione 2.4)  
 
 L'associazione non utilizza **alcuno strumento di tracciamento**, non effettua **alcuna profilazione** e non svolge **alcuna pubblicità commerciale**.
 
@@ -105,8 +114,9 @@ L'associazione non utilizza **alcuno strumento di tracciamento**, non effettua *
 Non trasmettiamo i dati personali **a terzi**.  
 Eccezioni solo:
 
-- in caso di obbligo legale, oppure  
-- se piattaforme esterne (come LinkedIn Events) sono tecnicamente necessarie.
+- in caso di obbligo legale,  
+- se piattaforme esterne (come LinkedIn Events) sono tecnicamente necessarie, oppure  
+- se il vostro indirizzo IP viene trasmesso a Cloudflare e unpkg al caricamento del modulo di iscrizione (vedi sezione 2.3).
 
 ### 4.1 Trattamento da parte di Webling
 

@@ -7,7 +7,7 @@ permalink: /fr/privacy/
 ---
 
 ## ICS Security Switzerland
-_Version du 21 mars 2026_
+_Version du 23 décembre 2026_
 
 La présente politique de confidentialité informe sur la manière dont l'association **ICS Security Switzerland** traite les données personnelles au sens de la loi suisse sur la protection des données (LPD).  
 Elle s'applique aux membres de l'association, aux personnes intéressées, aux participants aux événements et aux visiteurs de notre site web.
@@ -71,6 +71,7 @@ Lors de l'adhésion à l'association et de l'inscription via le **portail Weblin
 - Historique de facturation et de paiement (cotisations)  
 - **Secteur d'activité**  
 - **Ville / lieu de résidence**  
+- Langue préférée  
 
 Ces informations sont utilisées pour :
 
@@ -84,6 +85,13 @@ Aucun profilage.**
 
 La gestion des membres et l'inscription sont assurées via le logiciel **Webling** de uSystems GmbH (Suisse). Les données sont stockées exclusivement en Suisse ou dans l'UE.
 
+Le formulaire d'adhésion de notre site est chargé directement depuis Webling. À l'ouverture de la page, le formulaire charge également des fichiers techniques depuis les serveurs de **Cloudflare** (cdnjs.cloudflare.com) et d'**unpkg** (unpkg.com). Votre adresse IP est ainsi transmise à ces fournisseurs, dont les serveurs peuvent se trouver en dehors de la Suisse et de l'UE.
+
+---
+
+### 2.4 Photos d'événements
+Nous publions sur notre site quelques photos de groupe de nos événements. Si vous êtes reconnaissable sur l'une d'elles et ne le souhaitez pas, écrivez à **info@icssec.ch** et nous retirerons la photo.
+
 ---
 
 ## 3. Finalités du traitement des données
@@ -95,6 +103,7 @@ Nous utilisons les données exclusivement pour :
 - La communication relative aux activités de l'association  
 - La gestion des membres  
 - L'organisation collaborative de contenus, formations & visites de sites  
+- La publication de photos de groupe de nos événements sur ce site (voir section 2.4)  
 
 L'association n'utilise **aucun outil de suivi**, ne procède **à aucun profilage** et ne fait **aucune publicité commerciale**.
 
@@ -105,8 +114,9 @@ L'association n'utilise **aucun outil de suivi**, ne procède **à aucun profila
 Nous ne transmettons **pas** les données personnelles à des tiers.  
 Exceptions uniquement :
 
-- s'il existe une obligation légale, ou  
-- si des plateformes externes (comme LinkedIn Events) sont techniquement nécessaires.
+- s'il existe une obligation légale,  
+- si des plateformes externes (comme LinkedIn Events) sont techniquement nécessaires, ou  
+- si votre adresse IP est transmise à Cloudflare et à unpkg lors du chargement du formulaire d'adhésion (voir section 2.3).
 
 ### 4.1 Traitement par Webling
 

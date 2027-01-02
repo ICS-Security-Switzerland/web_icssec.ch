@@ -1,33 +1,18 @@
 ---
 layout: page
 title: About us
-description: "Who is behind ICS Security Switzerland: a neutral, non-profit association based in Bern, its board and its members."
+description: "Who is behind ICS Security Switzerland: a neutral, non-profit association based in Bern and its board."
 lang: en
 permalink: /about/
 ---
 
-**ICS Security Switzerland** is a neutral, non-profit association that brings together engineers, operators, integrators, and assessors dedicated to advancing OT and IACS security beyond individual organizations and commercial interests.
+**ICS Security Switzerland** is a neutral, non-profit association based in Bern. It brings together operators, integrators, engineers and assessors to talk openly about OT security, without a sales agenda.
 
-We are a small but motivated group of professionals who believe in collaboration, not competition — and in connecting people who care about industrial cybersecurity in Switzerland.
+{% include photo.html src="gv-2026-05.jpg" alt="Members of the association around a long table with food and drinks" caption="General assembly in Zurich, May 2026" %}
 
----
-
-### Our Team
+## Our Team
 
 {% include team.html lang=page.lang %}
-
----
-
-### Our Members
-
-Our most important asset.
-
-- Experts, learners, and curious minds from across industries  
-- Open to sharing knowledge and experiences  
-- Driven by collaboration, not competition  
-- The reason this community exists in the first place  
-
----
 
 <dl class="facts">
   <div><dt>Founded</dt><dd>9 September 2025</dd></div>
